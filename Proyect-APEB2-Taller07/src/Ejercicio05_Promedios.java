@@ -49,5 +49,13 @@ public class Ejercicio05_Promedios {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run-single:
+Kimberly Gonzalez: 10.0 Promedio Sobresaliente
+Mark Hogan: 10.0 Promedio Sobresaliente
+Teresa Martinez: 9.1 Promedio Sobresaliente
+Julia Johnson: 7.0 Promedio Bueno
+Mark Cook: 6.1 Promedio Bueno
+Jennifer Manning: 4.0 Promedio Regular
+Juan Vasquez: 8.0 Promedio Bueno
+BUILD SUCCESSFUL (total time: 6 seconds)
  */
