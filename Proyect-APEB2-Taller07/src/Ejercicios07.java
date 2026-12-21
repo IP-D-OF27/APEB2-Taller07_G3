@@ -63,5 +63,41 @@ public class Ejercicios07 {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run-single:
+Promedio del paralelo C: 4,48
+
+-------ESTUDIANTES POR ENCIMA DEL PROMEDIO-------
+Estudiante: Maria ---> Nota: 9.51
+Estudiante: Carlos ---> Nota: 10.0
+Estudiante: Andy ---> Nota: 9.58
+Estudiante: Roberto ---> Nota: 6.53
+Estudiante: Rodrigo ---> Nota: 4.98
+Estudiante: Martina ---> Nota: 7.18
+Estudiante: Alfonsina ---> Nota: 6.59
+Estudiante: Tendou ---> Nota: 8.74
+Estudiante: Guido ---> Nota: 8.32
+
+-------ESTUDIANTES POR DEBAJO DEL PROMEDIO-------
+Estudiante: Diego ---> Nota: 4.06
+Estudiante: Sofia ---> Nota: 3.28
+Estudiante: Carla ---> Nota: 4.09
+Estudiante: Mateo ---> Nota: 0.02
+Estudiante: Romeo ---> Nota: 0.56
+Estudiante: Teo ---> Nota: 3.38
+Estudiante: Teresa ---> Nota: 2.11
+Estudiante: Jeremi ---> Nota: 2.16
+Estudiante: Ana ---> Nota: 3.46
+Estudiante: Alejandro ---> Nota: 1.91
+Estudiante: Penelope ---> Nota: 3.38
+Estudiante: Kim ---> Nota: 2.71
+Estudiante: Nanase ---> Nota: 0.33
+Estudiante: Estalin ---> Nota: 0.73
+Estudiante: Brandon ---> Nota: 3.94
+
+-------MEJOR CALIFICACION-------
+Estudiante: Carlos ---> Nota: 10.0
+
+-------PEOR CALIFICACION-------
+Estudiante: Mateo ---> Nota: 0.02
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
